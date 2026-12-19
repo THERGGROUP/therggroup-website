@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RG File Lock privacy policy · THE RG GROUP</title>
-<meta name="claude:search" content="Privacy policy for RG File Lock, a Windows file locker app by THE RG GROUP (Rohtashgarh Infra LLP). Explains that the app works offline, collects no personal data and stores only small settings files on the user's PC. Plain readable policy page with contact details.">
+<meta name="claude:search" content="Privacy policy for RG File Lock, a Windows file locker app by THE RG GROUP (Rohtashgarh Infra LLP). Explains that the app collects only the user's email (for password reset and account restore, with consent), what is stored, retention, service providers and DPDP Act rights. Plain readable policy page with contact details.">
 <link rel="icon" href="rg-file-lock.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -33,34 +33,94 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding:
 <nav><a href="index.html">← THE RG GROUP</a></nav>
 <main>
   <h1>Privacy policy for RG File Lock</h1>
-  <p class="meta">Published by Rohtashgarh Infra LLP (THE RG GROUP). Last updated: 10 December 2026.</p>
+  <p class="meta">Published by Rohtashgarh Infra LLP (THE RG GROUP). Last updated: 19 December 2026.</p>
 
-  <p>RG File Lock is a Windows app that locks (encrypts) files and folders on your own PC. This policy explains what the app does with your information. In short: <strong>the app does not collect, send or sell any of your data.</strong></p>
+  <p>RG File Lock is a Windows app that locks (encrypts) files and folders on your own PC. This policy explains what personal data the app uses, why, and what rights you have under India's Digital Personal Data Protection Act, 2023 (DPDP Act).</p>
+  <p><strong>In short:</strong> to let you reset a forgotten main password and get your account back after reinstalling, the app asks for your email address. We keep your email (encrypted) and a protected backup of your account key on our server. <strong>Your files, file names and password never leave your PC.</strong> We do not show ads, track you or sell your data.</p>
 
-  <h2>Data we collect</h2>
-  <p>None. RG File Lock has no account, no sign-in, no advertising and no analytics. The app does not connect to the internet and does not send your files, PIN, password or any usage information to us or to anyone else.</p>
+  <h2>Who is responsible for your data</h2>
+  <p>Rohtashgarh Infra LLP (THE RG GROUP), Ward No. 11, Makrain, Dalmianagar, Dehri, Rohtas, Bihar 821305, India, is the Data Fiduciary for the data described here. Contact: <a href="mailto:admin@therggroup.in">admin@therggroup.in</a>.</p>
+
+  <h2>Data we collect and keep on our server</h2>
+  <ul>
+    <li><strong>Your email address.</strong> Stored encrypted, together with a one-way code made from it so we can find your account without reading the email.</li>
+    <li><strong>A protected backup of your account key.</strong> This is a small piece of data (not your files) that lets you reset your main password and restore your account on a new or reinstalled PC. It is stored encrypted, with the encryption key kept separately from the database.</li>
+    <li><strong>A random account number</strong> made by the app, and the dates your account was created, last used and last reset.</li>
+  </ul>
+
+  <h2>Data kept only for a short time</h2>
+  <ul>
+    <li><strong>Email codes:</strong> the 6-digit code we email you is stored only as a one-way code and expires after 10 minutes. After you enter it, a single-use session lasts at most 15 minutes.</li>
+    <li><strong>Internet address (IP):</strong> to stop misuse, we count requests per internet address. We keep only a one-way code of the address, never the address itself, and remove these counters within a day.</li>
+  </ul>
+  <p>Our server does not log the contents of requests or your email address.</p>
+
+  <h2>What we never collect</h2>
+  <p>Your files and their contents, file and folder names, your PIN or password, your contacts, location, or any usage analytics. The app has no advertising.</p>
+
+  <h2>Why we use your data</h2>
+  <p>Only to:</p>
+  <ul>
+    <li>check that the email belongs to you (by sending a code),</li>
+    <li>let you reset a forgotten main password,</li>
+    <li>restore your account after you reinstall the app or move to a new PC,</li>
+    <li>let you delete your account, and</li>
+    <li>send you service emails about your account (for example "your password was reset", "your account was deleted", or a warning before an unused account is deleted).</li>
+  </ul>
+  <p>We do not send marketing emails and never sell or share your data for advertising.</p>
+
+  <h2>Your consent</h2>
+  <p>When you set up the app, it shows you this notice and asks you to tick "I agree that my email is used for this purpose" before anything is sent. You can withdraw your consent at any time by deleting your account (see below). Withdrawing consent does not affect what was done before it.</p>
+
+  <h2>When the app uses the internet</h2>
+  <p>Locking, opening and unlocking files works fully offline. The app connects to our server only when you set up or restore an account, ask for or enter an email code, reset your password, delete your account, and occasionally (at most every few months) to mark your account as still in use, so it is not deleted for inactivity.</p>
+
+  <h2>Service providers</h2>
+  <p>We use two companies to run this service, under our instructions:</p>
+  <ul>
+    <li><strong>Cloudflare</strong> runs our server and database.</li>
+    <li><strong>Resend</strong> delivers the code and account emails, sent from <code>no-reply@therggroup.in</code>.</li>
+  </ul>
+  <p>These providers may process data on servers outside India. We transfer data only as allowed under the DPDP Act.</p>
+
+  <h2>How long we keep your data</h2>
+  <ul>
+    <li>Your account data is kept while you use the app.</li>
+    <li>If you delete your account, your email, key backup and account details are removed from our database straight away. Copies in the database provider's automatic backups expire on their own, normally within 30 days.</li>
+    <li>If your account is not used for 3 years, we email you a warning and delete it 48 hours later unless you open the app while connected to the internet.</li>
+  </ul>
 
   <h2>What stays on your PC</h2>
-  <p>To work, the app keeps a few small files on your own computer only:</p>
   <ul>
     <li>Your locked files (<code>.rglock</code>), saved where you choose.</li>
-    <li>A settings file with your language choice and the list of files you locked, in <code>%APPDATA%\RGFileLock</code>.</li>
-    <li>The public half of your recovery key, in the same folder. Your full recovery code is shown to you once and is not stored by the app.</li>
+    <li>Your account file (<code>vault.dat</code>) in <code>%APPDATA%\RGFileLock</code>. It holds your email and your account key, locked with your main password and Windows data protection.</li>
+    <li>A settings file with your language choice and the list of files you locked, in the same folder.</li>
     <li>Short-lived copies of files you open, in your Windows temporary folder. The app removes them when you finish, and deletes any left-over copies after a few hours.</li>
   </ul>
-  <p>Your PIN or password is never saved. If you forget it and lose your recovery code, we cannot open your files for you.</p>
+  <p>Your main password is never saved or sent anywhere.</p>
 
-  <h2>Recovery code by email</h2>
-  <p>If you choose "Email to myself", the app opens your own email program with the recovery code filled in. The email is sent by you, from your own account. We never see it.</p>
+  <h2>Your rights</h2>
+  <p>Under the DPDP Act you can:</p>
+  <ul>
+    <li><strong>Get information</strong> about the personal data we hold about you and how we use it.</li>
+    <li><strong>Correct or update</strong> your data. To change your email, delete your account and set it up again with the new email, or write to us.</li>
+    <li><strong>Erase</strong> your data: in the app open <em>Account</em> and choose to delete your account (we send a code to your email to confirm), or write to us.</li>
+    <li><strong>Nominate</strong> another person to use these rights for you if you die or become unable to.</li>
+    <li><strong>Raise a grievance</strong> with us, as below.</li>
+  </ul>
+  <p>Write from the email address linked to your account so we can confirm it is you. We will not ask for your password or your files.</p>
 
-  <h2>Permissions</h2>
-  <p>The app reads and writes only the files and folders you choose to lock or open. To protect locked files from being deleted by mistake, it can set a Windows file permission on them, which is removed when you unlock the file.</p>
+  <h2>Grievances</h2>
+  <p>For any complaint about your personal data, email our grievance contact at <a href="mailto:admin@therggroup.in">admin@therggroup.in</a> with the subject "RG File Lock privacy". We will reply as soon as possible and within the time the law requires. If you are not satisfied with our reply, you can complain to the Data Protection Board of India.</p>
 
   <h2>Children</h2>
-  <p>The app does not collect information from anyone, including children.</p>
+  <p>You must be 18 or older to set up an account. For a child, a parent or lawful guardian must set up the app with the parent's own email address; doing so gives the parent's consent.</p>
+
+  <h2>Security</h2>
+  <p>Files are encrypted on your PC with AES-256. Data on our server is encrypted, connections use HTTPS, and email codes are limited in number and time to stop guessing. If a data breach ever affects your data, we will inform you and the Data Protection Board as the law requires.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If the app ever starts to handle data differently, we will update this page and the date above before releasing that version.</p>
+  <p>If the app starts to handle data differently, we will update this page and the date above before releasing that version, and ask for your consent again where needed.</p>
 
   <h2>Contact</h2>
   <p>Rohtashgarh Infra LLP, Ward No. 11, Makrain, Dalmianagar, Dehri, Rohtas, Bihar 821305, India.<br>Email: <a href="mailto:admin@therggroup.in">admin@therggroup.in</a></p>
