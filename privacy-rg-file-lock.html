@@ -33,7 +33,7 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding:
 <nav><a href="index.html">← THE RG GROUP</a></nav>
 <main>
   <h1>Privacy policy for RG File Lock</h1>
-  <p class="meta">Published by Rohtashgarh Infra LLP (THE RG GROUP). Last updated: 19 December 2026.</p>
+  <p class="meta">Published by Rohtashgarh Infra LLP (THE RG GROUP). Last updated: 20 December 2026.</p>
 
   <p>RG File Lock is a Windows app that locks (encrypts) files and folders on your own PC. This policy explains what personal data the app uses, why, and what rights you have under India's Digital Personal Data Protection Act, 2023 (DPDP Act).</p>
   <p><strong>In short:</strong> to let you reset a forgotten main password and get your account back after reinstalling, the app asks for your email address. We keep your email (encrypted) and a protected backup of your account key on our server. <strong>Your files, file names and password never leave your PC.</strong> We do not show ads, track you or sell your data.</p>
@@ -94,10 +94,14 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding:
   <ul>
     <li>Your locked files (<code>.rglock</code>), saved where you choose.</li>
     <li>Your account file (<code>vault.dat</code>) in <code>%APPDATA%\RGFileLock</code>. It holds your email and your account key, locked with your main password and Windows data protection.</li>
-    <li>A settings file with your language choice and the list of files you locked, in the same folder.</li>
+    <li>A settings file in the same folder with your display preferences (language, dark or light theme, auto-close time) and the list of files and folders you locked.</li>
+    <li>A data folder for Microsoft Edge WebView2, which draws the app's screen, in <code>%APPDATA%\RGFileLock\webview</code>. The app's screen is built into the app and does not load websites in it.</li>
     <li>Short-lived copies of files you open, in your Windows temporary folder. The app removes them when you finish, and deletes any left-over copies after a few hours.</li>
   </ul>
-  <p>Your main password is never saved or sent anywhere.</p>
+  <p>Your main password is never saved or sent anywhere. Your settings and these files stay on your PC and are never sent to us.</p>
+
+  <h2>Rate, Share, Feedback and Contact buttons</h2>
+  <p>These buttons only open your own apps: the Microsoft Store (to rate or update the app), your email app, WhatsApp or your web browser. The app itself sends nothing through them. Shared text contains only the app's Store link. The Feedback email is pre-filled with the app version and PC type (x64 or ARM64); you can read or change it, and it is sent only if you press Send in your own email app.</p>
 
   <h2>Your rights</h2>
   <p>Under the DPDP Act you can:</p>
